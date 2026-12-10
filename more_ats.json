@@ -1,0 +1,713 @@
+{
+"swe": [
+[
+"Software Engineer, Scaled Abuse",
+"OpenAI",
+"San Francisco",
+"https://jobs.ashbyhq.com/openai/3c67f712-697d-48d8-b05c-01be896e61da",
+0
+],
+[
+"Android Engineer, Identity",
+"Stripe",
+"Seattle, WA",
+"https://stripe.com/jobs/search?gh_jid=8311069",
+0
+],
+[
+"Staff Software Engineer, Site Reliability Engineer",
+"Harvey",
+"San Francisco",
+"https://jobs.ashbyhq.com/harvey/4d661139-19ad-42af-9f6c-a68c71263e14",
+0
+],
+[
+"Senior Software Engineer, Backend (Product Engineering)",
+"Brex",
+"San Francisco, California",
+"https://www.brex.com/careers/8815495002?gh_jid=8815495002",
+0
+],
+[
+"Software Engineer, Platform",
+"Sierra",
+"San Francisco, CA",
+"https://jobs.ashbyhq.com/Sierra/d77487f9-bab3-44c6-be18-744e7125c8b3",
+0
+],
+[
+"Software Engineer, Security, Cloud",
+"Ramp",
+"New York, NY (HQ)",
+"https://jobs.ashbyhq.com/ramp/34413f8d-26bf-4bbc-8ade-eb309a0e2245",
+1
+],
+[
+"Senior Mobile Software Engineer, Quality Engineering",
+"Airbnb",
+"Brazil - Remote",
+"https://careers.airbnb.com/positions/7453190?gh_jid=7453190",
+1
+],
+[
+"Infrastructure Software Engineer, Apps Platform",
+"Scale AI",
+"London, UK",
+"https://job-boards.greenhouse.io/scaleai/jobs/4745021005",
+0
+],
+[
+"Member of Technical Staff (Software Engineer, Monetization)",
+"Perplexity",
+"San Francisco",
+"https://jobs.ashbyhq.com/Perplexity/043d6a58-87a1-4e3c-bf47-4dc351b94cf4",
+0
+],
+[
+"Software Engineer, Backend",
+"Plaid",
+"San Francisco HQ",
+"https://jobs.ashbyhq.com/plaid/5c5d4414-347c-4caa-be88-384dec2d074b",
+1
+],
+[
+"AI Infrastructure Engineer",
+"Intercom",
+"London, England",
+"https://job-boards.greenhouse.io/intercom/jobs/7824137",
+0
+],
+[
+"Product Engineer",
+"Cognition",
+"San Francisco",
+"https://jobs.ashbyhq.com/cognition/439404bb-3185-4d22-b6df-4a5e39a510d6",
+0
+],
+[
+"Software Engineer - Dedicated Inference",
+"Baseten",
+"San Francisco",
+"https://jobs.ashbyhq.com/baseten/fc6e5f2e-eb2d-4a6c-8a51-8422e8662bde",
+1
+],
+[
+"Staff Software Engineer, Inference Platform",
+"Cerebras",
+"Sunnyvale, CA",
+"https://jobs.ashbyhq.com/cerebras/ef15b7be-2fa3-4343-81aa-47ef65171af0",
+0
+],
+[
+"Member of Technical Staff, Modeling",
+"Cohere",
+"London",
+"https://jobs.ashbyhq.com/cohere/3136a5a5-06fd-4c82-8b72-a43467e6b128",
+1
+],
+[
+"Member of Technical Staff, Nexus",
+"Fireworks AI",
+"San Mateo",
+"https://jobs.ashbyhq.com/fireworks/2d0a20e1-8b0a-40b0-9b5e-514bca715fba",
+0
+],
+[
+"Software Engineer: Platform",
+"Rogo",
+"New York City",
+"https://jobs.ashbyhq.com/Rogo/04777127-53d6-49cb-9372-4332280857a1",
+0
+],
+[
+"Staff Software Engineer, Open Source Server",
+"Temporal",
+"United States (Remote)",
+"https://jobs.ashbyhq.com/temporal/f40a7b70-71c0-49f6-ba9f-1df2de9b46d9",
+1
+],
+[
+"Backend Product Software Engineer",
+"Dropbox",
+"Remote - Mexico",
+"https://jobs.dropbox.com/listing/7172701?gh_jid=7172701",
+1
+],
+[
+"Software Engineer, Product",
+"Decagon",
+"London",
+"https://jobs.ashbyhq.com/decagon/28366d07-ae89-428c-8593-1840591bfc18",
+0
+],
+[
+"Full-Stack Engineer (Backend Leaning)",
+"ElevenLabs",
+"United Kingdom",
+"https://jobs.ashbyhq.com/ElevenLabs/c7d59014-b918-4c15-ae33-79f5c9f2cf9f",
+1
+],
+[
+"Senior Product Engineer (TS/NodeJS/Vue)",
+"n8n",
+"Germany",
+"https://jobs.ashbyhq.com/n8n/896c58a8-0388-4037-b265-82b15633a568",
+1
+],
+[
+"AI Platform Engineer",
+"Supabase",
+"Remote, Global",
+"https://jobs.ashbyhq.com/supabase/3b5d54ca-741b-45ac-bd3f-31605a0d3541",
+1
+],
+[
+"Data Platform Engineer",
+"Lovable",
+"Stockholm",
+"https://jobs.ashbyhq.com/lovable/cfef6fe1-e0c9-4139-8618-b51bfb1dc683",
+0
+],
+[
+"Senior Staff Software Engineer, Benefits",
+"Gusto",
+"New York, NY - Hybrid",
+"https://job-boards.greenhouse.io/gusto/jobs/8204399",
+0
+],
+[
+"Member of Technical Staff, Financial Data",
+"Vercel",
+"San Francisco, New York City",
+"https://job-boards.greenhouse.io/vercel/jobs/6231535004",
+0
+],
+[
+"Software Engineer, Backend",
+"Exa",
+"San Francisco, California",
+"https://jobs.ashbyhq.com/exa/41eb773d-9909-422c-b6b8-5bbdc407d318",
+0
+],
+[
+"Staff Product Engineer - Americas",
+"Ashby",
+"Remote - US",
+"https://jobs.ashbyhq.com/Ashby/6a15668c-3f98-4404-8f1f-927cddfc5af7",
+1
+],
+[
+"Senior Backend Engineer - Product",
+"Mercury",
+"San Francisco, CA",
+"https://job-boards.greenhouse.io/mercury/jobs/6101148004",
+1
+],
+[
+"Member of Technical Staff - Systems",
+"Modal",
+"New York",
+"https://jobs.ashbyhq.com/modal/9b33ebe7-e829-4f03-97ba-5c94dbd7daf6",
+0
+],
+[
+"Senior iOS Engineer",
+"Duolingo",
+"New York, NY",
+"https://careers.duolingo.com/jobs/8393272002?gh_jid=8393272002",
+0
+],
+[
+"Senior / Staff Software Engineer, Frontend",
+"Suno",
+"NYC",
+"https://jobs.ashbyhq.com/suno/fd50a42b-a5f9-4dc3-8c3f-763f4e06b4d8",
+0
+],
+[
+"Senior Software Engineer, Identity",
+"Vanta",
+"Remote U.S.",
+"https://jobs.ashbyhq.com/vanta/470689af-bbce-4c96-818e-408bf4a6c8e5",
+1
+],
+[
+"Software Engineer, AI Agent",
+"Hex",
+"San Francisco",
+"https://jobs.ashbyhq.com/hex/f5e3e677-5fdb-4012-badb-1b709ed37e11",
+1
+],
+[
+"Software Engineer, Product (all levels)",
+"Render",
+"Remote: United States",
+"https://jobs.ashbyhq.com/render/c7d896f2-20a9-4b44-9f7d-13929a0fe453",
+1
+],
+[
+"Staff Software Engineer, AI Platform",
+"Sentry",
+"San Francisco, California",
+"https://jobs.ashbyhq.com/sentry/81f09568-da7d-4ed1-8283-614f846c9b00",
+1
+],
+[
+"Senior Software Engineer, Compute Platform",
+"Replit",
+"Foster City, CA",
+"https://jobs.ashbyhq.com/replit/659a8e1e-69ba-44c0-a632-96665051a3e8",
+1
+],
+[
+"Member of Technical Staff, Machine Learning",
+"Abridge",
+"SF Office",
+"https://jobs.ashbyhq.com/Abridge/097490e8-48c6-46e3-a0ce-882151fb4fa2",
+1
+],
+[
+"Senior Software Engineer, Fullstack [Future Opening]",
+"Webflow",
+"Argentina",
+"https://jobs.ashbyhq.com/webflow/a88c5ceb-df72-471c-856a-a4867b80cd75",
+1
+],
+[
+"Senior Software Engineer, Consumer Revenue",
+"Discord",
+"San Francisco Bay Area",
+"https://job-boards.greenhouse.io/discord/jobs/8731320002",
+0
+],
+[
+"Senior Product Engineer [Backend]",
+"Attio",
+"London",
+"https://jobs.ashbyhq.com/attio/0c324962-7ae8-4f1b-9eb4-2047babc4bd8",
+1
+],
+[
+"Infrastructure Engineer - SRE",
+"WorkOS",
+"United States & Canada",
+"https://jobs.ashbyhq.com/workos/cff5a16f-fd1c-4b64-9b66-8a8321122375",
+0
+],
+[
+"Product Engineer (Full Stack)",
+"Granola",
+"London",
+"https://jobs.ashbyhq.com/granola/beb98f7b-a6c8-4949-a0c1-1ac963dfa449",
+0
+],
+[
+"Software Engineer, Product",
+"Warp",
+"New York",
+"https://jobs.ashbyhq.com/warp/655962db-5fbe-40cc-a072-9522295b3cbc",
+0
+],
+[
+"Platform Engineer",
+"E2B",
+"Remote - EU",
+"https://jobs.ashbyhq.com/e2b/f59dfa81-5b38-44da-90f5-0319eb31b627",
+1
+],
+[
+"Principal Software Engineer, Product",
+"Pika",
+"US remote",
+"https://jobs.ashbyhq.com/pika/772cd189-caa1-41bc-a0a0-0bb67ef7b3a6",
+1
+],
+[
+"Machine Learning Infrastructure Engineer",
+"Character.AI",
+"Redwood City, CA",
+"https://jobs.ashbyhq.com/character/13006848-6a69-4467-9274-5d54e80b965d",
+1
+],
+[
+"Senior Full Stack Engineer (Agentic Search) - Platform",
+"Tavily",
+"New York City, New York",
+"https://job-boards.eu.greenhouse.io/tavily/jobs/5026691101?gh_jid=5026691101",
+0
+],
+[
+"Software Engineer (Generalist)",
+"Midjourney",
+"San Francisco",
+"https://jobs.ashbyhq.com/midjourney/3b47cf49-1d9a-4b2c-a82e-3e9d656632c4",
+0
+],
+[
+"Senior/Staff Software Engineer, Database Team",
+"Pinecone",
+"New York City",
+"https://jobs.ashbyhq.com/pinecone/4ef4269b-94c4-4c7c-93ee-15a882caa767",
+1
+]
+],
+"mkt": [
+[
+"Product Marketing Lead, Financial Services",
+"OpenAI",
+"San Francisco",
+"https://jobs.ashbyhq.com/openai/0e078d07-fb0b-4893-b90a-f50e413f3e13",
+0
+],
+[
+"AI Transformation Lead, Marketing",
+"Stripe",
+"San Francisco, New York",
+"https://stripe.com/jobs/search?gh_jid=8287910",
+1
+],
+[
+"Analyst Relations Lead, Enterprise Marketing",
+"Anthropic",
+"San Francisco, CA",
+"https://job-boards.greenhouse.io/anthropic/jobs/5497045008",
+0
+],
+[
+"Product Marketing Manager",
+"Sierra",
+"San Francisco, CA",
+"https://jobs.ashbyhq.com/Sierra/66324233-f3af-496a-b43d-ebe1a6a0e2d0",
+0
+],
+[
+"Product Marketing Manager - General (All Levels)",
+"Ramp",
+"New York, NY (HQ)",
+"https://jobs.ashbyhq.com/ramp/cdc3cb5a-8c6d-4820-86cf-5f9daa2b41fc",
+1
+],
+[
+"Communications Manager, Trust",
+"Airbnb",
+"San Francisco, United States",
+"https://careers.airbnb.com/positions/8385577?gh_jid=8385577",
+0
+],
+[
+"Lifecycle Marketing Manager, Campaign Strategy & Execution",
+"Notion",
+"San Francisco, California",
+"https://jobs.ashbyhq.com/notion/576401b9-66e7-4407-a9e2-8aafaa590082",
+1
+],
+[
+"Product Marketing Manager, Partnerships",
+"Perplexity",
+"San Francisco",
+"https://jobs.ashbyhq.com/Perplexity/d5bc2302-202f-4596-9c4d-8720d1e79064",
+1
+],
+[
+"Product Communications Manager",
+"Plaid",
+"New York City Office",
+"https://jobs.ashbyhq.com/plaid/7c89a775-c8b0-4a31-9e98-1e856a29ac3e",
+1
+],
+[
+"Brand Marketer",
+"Cognition",
+"San Francisco",
+"https://jobs.ashbyhq.com/cognition/23b1c551-42ed-4cf7-828c-d3b65569bb41",
+0
+],
+[
+"Field Marketing Manager",
+"Baseten",
+"New York",
+"https://jobs.ashbyhq.com/baseten/c6e86fec-9412-4d47-b23c-19da03003364",
+1
+],
+[
+"Head of Technical Product Marketing",
+"Cerebras",
+"Sunnyvale, CA",
+"https://jobs.ashbyhq.com/cerebras/a030ba12-7a42-4003-a800-2aa2baeafc53",
+1
+],
+[
+"Senior Manager, Customer Marketing",
+"Fireworks AI",
+"United States, Remote",
+"https://jobs.ashbyhq.com/fireworks/6e2c87dd-131f-42dd-aa71-47ba933ecb88",
+1
+],
+[
+"Field Marketing Manager",
+"Rogo",
+"New York City",
+"https://jobs.ashbyhq.com/Rogo/5c7ba1dd-27be-4b84-8e65-81f4450101bc",
+0
+],
+[
+"APJ Communications Lead",
+"Dropbox",
+"Remote - Australia: Select locations",
+"https://jobs.dropbox.com/listing/8393442?gh_jid=8393442",
+1
+],
+[
+"Field Marketing Manager",
+"Decagon",
+"San Francisco",
+"https://jobs.ashbyhq.com/decagon/a39c6519-3347-4562-8c5c-533cee4224e4",
+0
+],
+[
+"B2B Marketing - India",
+"ElevenLabs",
+"Remote",
+"https://jobs.ashbyhq.com/ElevenLabs/258de005-ab84-4cc7-9a59-1df0c74a12b8",
+1
+],
+[
+"Developer Relations Engineer",
+"Supabase",
+"Remote, San Francisco",
+"https://jobs.ashbyhq.com/supabase/a1320bbf-bfae-49a8-a1b7-12eeccaf39ca",
+1
+],
+[
+"Trust Communications",
+"Lovable",
+"London",
+"https://jobs.ashbyhq.com/lovable/933f4857-6a41-4b78-bbcb-c9895b18055a",
+0
+],
+[
+"Senior Performance Marketing Manager, Paid Social",
+"Gusto",
+"Atlanta, GA - Hybrid",
+"https://job-boards.greenhouse.io/gusto/jobs/8356810",
+1
+],
+[
+"Creative Video Producer",
+"Exa",
+"San Francisco, California",
+"https://jobs.ashbyhq.com/exa/94dd327d-5105-4b6f-8a72-e8d4d330a4e1",
+0
+],
+[
+"Developer Relations Engineer",
+"Modal",
+"San Francisco",
+"https://jobs.ashbyhq.com/modal/546c9eb1-aaf7-47ba-8e9d-0bcd443b3e94",
+0
+],
+[
+"Head of Influencers & Community",
+"Duolingo",
+"New York, NY",
+"https://careers.duolingo.com/jobs/8548793002?gh_jid=8548793002",
+0
+],
+[
+"Paid Social Creative Strategist (Contract)",
+"Suno",
+"Los Angeles",
+"https://jobs.ashbyhq.com/suno/984a5e2f-9370-4912-95f5-17ea1988171c",
+0
+],
+[
+"Product Marketing Manager, Technical",
+"Vanta",
+"Remote U.S.",
+"https://jobs.ashbyhq.com/vanta/034d22e8-523e-4bc8-b6b4-13df39e2ea54",
+1
+],
+[
+"Growth Marketing Manager - Paid Marketing",
+"Hex",
+"San Francisco",
+"https://jobs.ashbyhq.com/hex/98482446-835b-46ed-b2fc-00ad9ced8082",
+1
+],
+[
+"Startup Marketing",
+"Render",
+"Remote: United States",
+"https://jobs.ashbyhq.com/render/503569c8-f629-44fa-9d69-72e2c6c532f1",
+1
+],
+[
+"Startups Marketing Lead",
+"Sentry",
+"San Francisco, California",
+"https://jobs.ashbyhq.com/sentry/1b63fc5e-ee6e-42b4-924c-a48836722cba",
+1
+],
+[
+"Growth Marketing",
+"Abridge",
+"SF Office",
+"https://jobs.ashbyhq.com/Abridge/e645e5ae-459b-4bb8-abe5-a4689d3a0820",
+1
+],
+[
+"Creative Producer",
+"Linear",
+"North America",
+"https://jobs.ashbyhq.com/linear/f16dd5e9-ed10-4b8e-b5d7-1b8b5e3f002f",
+1
+],
+[
+"Senior Developer Advocate, Gaming Advertising",
+"Discord",
+"San Francisco Bay Area",
+"https://job-boards.greenhouse.io/discord/jobs/8953922002",
+0
+],
+[
+"Communications Lead",
+"Attio",
+"New York",
+"https://jobs.ashbyhq.com/attio/20ac9446-220e-41d6-a522-30ee3482b779",
+1
+],
+[
+"Developer Relations",
+"WorkOS",
+"San Francisco",
+"https://jobs.ashbyhq.com/workos/bb4e927b-5bbd-4704-954d-5b716c3ff1f3",
+1
+],
+[
+"Affiliate and Influencer Marketer",
+"Granola",
+"London",
+"https://jobs.ashbyhq.com/granola/ad8368db-16ca-4f7e-8b42-73e55a40464a",
+0
+],
+[
+"Product Marketing Manager",
+"Warp",
+"New York",
+"https://jobs.ashbyhq.com/warp/47706ef6-2b88-4953-af98-65f3663e46fd",
+0
+],
+[
+"Head of DevRel and Ecosystems",
+"E2B",
+"San Francisco",
+"https://jobs.ashbyhq.com/e2b/648efda2-d209-41eb-83fc-e6d1370fba71",
+0
+],
+[
+"Creator and Influencer Partnerships Manager",
+"Pika",
+"Palo Alto HQ",
+"https://jobs.ashbyhq.com/pika/4a4c57d7-0991-4bc2-9273-a6d5a18a3fef",
+0
+],
+[
+"Growth - Lifecycle Lead (B2B)",
+"OpenAI",
+"San Francisco",
+"https://jobs.ashbyhq.com/openai/effa8b95-3b2d-4f57-8fcd-b3c9b3c142ba",
+1
+],
+[
+"Growth Marketing Manager - Web & Organic, SMB Ads",
+"OpenAI",
+"San Francisco",
+"https://jobs.ashbyhq.com/openai/9fac9e21-ee83-487a-a537-297a0666a85d",
+1
+],
+[
+"Community Marketing Manager",
+"Anthropic",
+"San Francisco, CA",
+"https://job-boards.greenhouse.io/anthropic/jobs/5503250008",
+0
+],
+[
+"Content Strategy Lead, Executive Programs",
+"Anthropic",
+"San Francisco, CA",
+"https://job-boards.greenhouse.io/anthropic/jobs/5468266008",
+0
+],
+[
+"Performance Marketing Manager",
+"Vercel",
+"San Francisco, New York City",
+"https://job-boards.greenhouse.io/vercel/jobs/6011904004",
+0
+],
+[
+"Senior Developer Relations, Twitter Brand Rep",
+"Supabase",
+"Remote, Global",
+"https://jobs.ashbyhq.com/supabase/985abb8d-cb2b-4f32-97d7-497e9f89e3ce",
+1
+],
+[
+"Dev Experiences and Community Lead (SF)",
+"Supabase",
+"San Francisco, CA",
+"https://jobs.ashbyhq.com/supabase/715ba1ea-bd0b-4960-9d5a-defca99f2e24",
+0
+],
+[
+"Developer Relations",
+"Linear",
+"North America",
+"https://jobs.ashbyhq.com/linear/1d652292-04d9-405c-8101-578efd020e94",
+1
+],
+[
+"Product Marketing Manager",
+"Linear",
+"North America",
+"https://jobs.ashbyhq.com/linear/c0abc97e-b4d7-4ad7-bd13-bc40f4023227",
+1
+],
+[
+"SMB Marketing Manager",
+"Notion",
+"Tokyo, Japan",
+"https://jobs.ashbyhq.com/notion/34a5e41b-1457-46ca-8e35-5cfc4ad81b3f",
+1
+],
+[
+"Brand Marketing Lead",
+"Notion",
+"San Francisco, California",
+"https://jobs.ashbyhq.com/notion/14879c7f-ded7-4e7f-932c-fb4a294afd68",
+1
+],
+[
+"Developer Advocate, Payload",
+"Figma",
+"San Francisco, CA",
+"https://boards.greenhouse.io/figma/jobs/6231582004?gh_jid=6231582004",
+0
+],
+[
+"Product Marketing Manager - Figma Weave (Tel Aviv, Israel)",
+"Figma",
+"Tel Aviv, Israel",
+"https://boards.greenhouse.io/figma/jobs/6105673004?gh_jid=6105673004",
+0
+],
+[
+"Briefing Content Strategist",
+"Stripe",
+"Remote in the US",
+"https://stripe.com/jobs/search?gh_jid=8376773",
+1
+]
+]
+}

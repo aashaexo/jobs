@@ -1,6 +1,11 @@
 import html, json
 E = html.escape
 FDE = json.load(open("fde_links.json"))
+MORE = json.load(open("more_ats.json"))
+MORE["fde"] = json.load(open("fde_all.json"))
+for k, v in json.load(open("hyd.json")).items():
+    MORE[k] += v
+MORE_TITLE = {"fde": "All FDE roles", "swe": "More roles", "mkt": "More roles"}
 def fd(path): return FDE[path]
 
 # (company, logo, domain, line, [(title, location, url, remote)])
@@ -186,12 +191,24 @@ def guide():
                f'<p class="end">If it feels rushed, it probably is. There will be another job tomorrow.</p></section>')
     return "".join(out)
 
+def row(t, co, loc, url, remote, kind=""):
+    tag = ('<span class="tag">Remote</span>' if remote else '') + (f'<span class="tag">{E(kind)}</span>' if kind else '')
+    return (f'<a class="row" href="{E(url)}" target="_blank" rel="noopener" data-r="{remote}"><span class="mono">{E(co[:1].upper())}</span>'
+            f'<span class="rt"><span class="jt">{E(t)}</span><span class="jl">{E(co)}<i>·</i>{E(loc)}{tag}</span></span><span class="ar">{ARROW}</span></a>')
+
+def more(key):
+    rows = MORE[key]
+    return (f'<section class="more"><div class="mh"><h3>{MORE_TITLE[key]} <em>{len(rows)}</em></h3>'
+            f'<div class="tools"><input class="q" placeholder="Search" autocomplete="off">'
+            f'<button class="chip rm" type="button">Remote only</button></div></div>'
+            f'<div class="list">{"".join(row(*r) for r in rows)}<p class="empty" hidden>No roles match.</p></div></section>')
+
 nav, panels = [], []
 for key, title, sub, cos in SECTIONS:
-    count = sum(len(c[4]) for c in cos)
+    count = sum(len(c[4]) for c in cos) + len(MORE[key])
     nav.append(f'<button class="nl" data-s="{key}"><span>{E(title)}</span><em>{count}</em></button>')
     panels.append(f'<section class="panel" data-s="{key}" hidden><div class="ph"><h2>{E(title)}</h2><p>{E(sub)}</p></div>'
-                  f'<div class="cos">{"".join(company(c) for c in cos)}</div></section>')
+                  f'<div class="cos">{"".join(company(c) for c in cos)}</div>{more(key)}</section>')
 n_sites = sum(len(g[2]) for g in GUIDE_GROUPS)
 nav.append(f'<button class="nl" data-s="guide"><span>Remote Job Guide</span><em>{n_sites}</em></button>')
 panels.append(f'<section class="panel" data-s="guide" hidden><div class="ph"><h2>Remote Job Guide</h2>'
